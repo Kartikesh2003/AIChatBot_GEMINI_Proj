@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Technical AI Chat Bot</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    body {
+      background: radial-gradient(circle at top, #0f2027, #203a43, #2c5364);
+      height: 100vh;
+      color: #e5e7eb;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container d-flex justify-content-center align-items-center h-100">
+  <div class="text-center">
+    <i class="fa-solid fa-brain fa-5x mb-3 text-info"></i>
+    <h1>Technical AI Chat Bot</h1>
+
+    <form action="suggest/" method="POST">
+      {% csrf_token %}
+      <div class="input-group mt-4">
+        <input name="text" class="form-control" placeholder="Search technical query...">
+        <button class="btn btn-info">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
+    </form>
+
+  
+  </div>
+</div>
+
+</body>
+</html>
